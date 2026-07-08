@@ -1,5 +1,11 @@
-<!-- BEGIN:nextjs-agent-rules -->
-# This is NOT the Next.js you know
+# G Asistan AI Ajanları
 
-This version has breaking changes — APIs, conventions, and file structure may all differ from your training data. Read the relevant guide in `node_modules/next/dist/docs/` before writing any code. Heed deprecation notices.
-<!-- END:nextjs-agent-rules -->
+## Mevcut Ajanlar
+1. **NLP Ayrıştırıcı:** Metin girdilerini görevlere dönüştürür.
+2. **Sesli Asistan:** Sesli komutları işler ve yanıt verir.
+
+## İleri Düzey AI Altyapısı (Task 907-910)
+- **AI Agent Altyapısı (Task 907):** Otonom karar verebilen ajan mimarisi.
+- **Çoklu Model Desteği (Task 908):** GPT-4o, Claude 3.5, Gemini 1.5 Pro desteği.
+- **Otomatik Delegasyon (Task 909):** Görevlerin alt ajanlara veya kullanıcılara atanması.
+- **Mimari Hazırlık (Task 910):** Scalable micro-agent mimarisi.
